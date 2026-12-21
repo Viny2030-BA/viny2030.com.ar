@@ -18,14 +18,18 @@ Sitio comercial de servicios algorítmicos de transparencia para gobiernos y org
 
 | Monitor | URL |
 |---|---|
-| Mapa de Transparencia (hub) | https://mapatransparencia-production.up.railway.app |
-| Monitor Ejecutivo | https://jefaturagabinete-production.up.railway.app |
-| Monitor de Contratos v1 | https://gobbocomprartgn-production.up.railway.app |
-| Monitor de Contratos v2 | https://monitorcontratosv2-production-65d2.up.railway.app |
-| Monitor Legislativo · Diputados | https://monitorlegistativo-production.up.railway.app |
-| Monitor Legislativo · Senadores | https://monitorlegistativosenadores-production.up.railway.app |
-| Monitor Judicial | https://justicia-production-6a54.up.railway.app |
-| Índice IRI | https://monitor-production-f053.up.railway.app |
+| Mapa de Transparencia (hub) | https://mapa.ecosistematransparencia.com.ar |
+| Monitor Ejecutivo (Jefatura) | https://jefatura.ecosistematransparencia.com.ar |
+| Monitor de Contratos | https://contratos.ecosistematransparencia.com.ar |
+| Monitor de Licitaciones (Comprar) | https://comprar.ecosistematransparencia.com.ar |
+| Monitor Legislativo · Diputados | https://legislativo.ecosistematransparencia.com.ar |
+| Monitor Legislativo · Senadores | https://senadores.ecosistematransparencia.com.ar |
+| Monitor Judicial | https://justicia.ecosistematransparencia.com.ar |
+| Índice IRI | https://monitor.ecosistematransparencia.com.ar |
+| Ajuste presupuestario | https://ajuste.ecosistematransparencia.com.ar |
+| DECLA · Declaraciones juradas | https://decla.ecosistematransparencia.com.ar |
+| MEACI · Casos internacionales | https://meaci.ecosistematransparencia.com.ar |
+| Corrupción Estratégica | https://corrupcionestrategica-production.up.railway.app |
 
 ---
 
@@ -33,7 +37,7 @@ Sitio comercial de servicios algorítmicos de transparencia para gobiernos y org
 
 - HTML/CSS estático · sin dependencias de build
 - Tipografía: Playfair Display · Source Serif 4 · DM Mono (Google Fonts)
-- Deploy: GitHub Pages · dominio `viny2030.com.ar` via `CNAME`
+- Deploy: Railway (proyecto `reasonable-freedom`, servicio `viny2030.com.ar`) · dominio `www.viny2030.com.ar`; el apex redirige a `www`
 
 ---
 
